@@ -2,8 +2,6 @@
 
 <h1 align="center">Hola <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Ayush Bajgai</h1>
 <h3 align="center">Aspiring Data Analyst & AI/ML Specialist</h3>
-<h3 align="center">Masters on Data Science | University of Canberra</h3>
-
 
 ## 👨‍💻 About Me
 
